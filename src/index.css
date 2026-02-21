@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+.container {
+  width: 100%;
+  max-width: 1560px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: rgba(4, 3, 14, 0.916);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 100px;
+}
+
+.art-img {
+  display: flex;
+  align-items: center;
+  width: 285px;
+  height: 60px;
+}
+
+.art-a a {
+  color: #3a68b8;
+  text-decoration: none;
+  font-weight: 200;
+  font-size: 20px;
+}
+
+.art {
+  display: flex;
+  gap: 40px;
+  color: white;
+}
+
+button {
+  background-color: #3a68b8;
+  color: white;
+  border-radius: 5px;
+  width: 100px;
+  height: 40px;
+  border: none;
+}
+
+.home {
+  display: flex;
+  background-color: rgb(8, 5, 21);
+  /* text-align: center; */
+  height: 600px;
+}
+
+.next {
+  /* justify-content: center; */
+  /* text-align: center; */
+  align-items: center;
+  margin: 0 0 0 270px;
+}
+
+.next h5 {
+  color: #3a68b8;
+  margin-top: 130px;
+  /* text-align: center; */
+  font-weight: 600;
+  font-size: 15px;
+}
+.next h1 {
+  color: white;
+  font-weight: 900;
+  font-size: 45px;
+  /* text-align: center; */
+  margin-top: 20px;
+}
+
+.next p {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 35px;
+  color: rgba(255, 255, 255, 0.585);
+}
+
+.next button {
+  margin: 35px 20px;
+}
+
+.nen-img {
+  margin: 30px 0 0 100px;
+}
+
+.nen-img img {
+  width: 630px;
+  height: 500px;
+  margin-top: 20px;
+}
+
+.logo {
+  display: flex;
+  gap: 50px;
+  background-color: rgb(8, 5, 21);
+}
+.logo img {
+  width: 200px;
+  height: 50px;
+  margin-left: 90px;
+  margin-bottom: 60px;
+}
+
+.data {
+  display: flex;
+  background-color: rgb(0, 3, 16);
+}
+
+.app-img img {
+  width: 550px;
+  height: 450px;
+  margin: 50px 10px 60px 100px;
+}
+
+.app {
+  width: 450px;
+  height: 450px;
+  color: rgb(244, 235, 235);
+  margin: 170px 0 60px 40px;
+}
+
+.app h1 {
+  font-weight: 600;
+  font-size: 40px;
+}
+
+.app p {
+  font-size: 16;
+  font-weight: 500;
+  margin-top: 20px;
+  color: rgba(255, 255, 255, 0.704);
+}
+
+.app button {
+  margin-top: 35px;
+  width: 120px;
+}
+
+.lorem {
+  display: flex;
+  gap: 15px;
+  background-color: rgb(20, 11, 11);
+  height: 380px;
+}
+
+.win {
+  color: rgba(255, 255, 255, 0.8);
+  width: 360px;
+  height: 340px;
+  background-color: rgb(11, 1, 41);
+}
+
+.win-img {
+  color: rgba(255, 255, 255, 0.8);
+  width: 360px;
+  height: 340px;
+  background-color: rgb(11, 1, 41);
+}
+
+.win-img img {
+  margin: 48px 100px;
+}
+
+.win img {
+  margin: 30px 100px;
+}
+
+.win h2 {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.win-img h2 {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.win p {
+  margin: 25px 30px;
+  font-weight: 200;
+  font-size: 15px;
+}
+
+.win-img p {
+  margin: 20px 20px;
+  font-weight: 200;
+  font-size: 15px;
+}
+
+.and {
+  padding-top: 40px;
+  height: 100px;
+  background-color: rgb(20, 11, 11);
+  text-align: center;
+}
+
+.about {
+  padding-top: 50px;
+  color: white;
+  background-color: rgb(20, 11, 11);
+  display: flex;
+}
+
+.our {
+  margin: 20px 0 30px 200px;
+  align-items: center;
+  /* text-align: center; */
+}
+
+.our h1 {
+  font-weight: 600;
+  font-size: 40px;
+}
+
+.our p {
+  color: rgba(255, 255, 255, 0.763);
+  font-weight: 400;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.our-img {
+  margin: 0 0 0 50px;
+}
+
+.our-img img {
+  width: 550px;
+  height: 500px;
+}
+
+.footer {
+  color: white;
+  background-color: rgb(6, 3, 31);
+  display: flex;
+  height: 500px;
+}
+
+.robot {
+  margin-left: 60px;
+}
+
+.robot h3 {
+  font-weight: 600;
+  font-size: 20px;
+  color: #3a68b8;
+}
+
+.robot p {
+  font-weight: 450;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.725);
+  margin-top: 20px;
+}
+
+.com {
+  margin-top: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.wall {
+  display: flex;
+}
+
+.info {
+  /* align-items: center; */
+  margin: 30px 30px 30px 50px;
+}
+
+.info h3 {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.info h6 {
+  font-weight: 450;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.725);
+  margin-top: 25px;
+}
+
+.stor {
+  margin: 30px 30px 30px 50px;
+}
+
+.stor h1 {
+  font-weight: 500;
+  font-size: 16px;
+}
